@@ -11,5 +11,6 @@ Home Screen
 ![image](https://user-images.githubusercontent.com/118576399/202835597-4dd62a80-352f-4996-ae07-d4ea0d2ebca8.png)
 
 User registration page
-![Uploading image.png…]()
+![image](https://user-images.githubusercontent.com/118576399/202835616-da7b63e8-141e-44f9-bc5f-bbaf7fa666ac.png)
+
 
